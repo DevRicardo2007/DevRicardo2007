@@ -1,69 +1,73 @@
 # 👋 Hi, I'm Romain ABE
 
-### Network & Cybersecurity Student · AI Enthusiast · Embedded Systems Explorer
+### 🎓 L2 Network & Cybersecurity Student · 🔐 Cybersecurity Enthusiast · 🤖 AI Explorer · ⚙️ Embedded Systems
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Network-Cybersecurity-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Network%20%26%20Cybersecurity-0A66C2?style=flat-square" />
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?style=flat-square" />
   <img src="https://img.shields.io/badge/Embedded%20Systems-333333?style=flat-square" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+<p>
+  <a href="https://github.com/DevRicardo2007">
+    <img src="https://img.shields.io/github/followers/DevRicardo2007?label=Followers&style=flat-square" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=DevRicardo2007&style=flat-square&color=blue" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a **second-year Bachelor's student in Computer Networks and Cybersecurity**, passionate about understanding how modern digital systems work, how they communicate, how they can be secured, and how artificial intelligence can make them smarter.
+I am a **second-year Bachelor's student in Computer Networks and Cybersecurity**, based in Togo, with a strong interest in building, securing, and understanding modern digital systems.
 
-My interests are centered around the intersection of:
+My technical interests sit at the intersection of:
 
-**Cybersecurity × Networks × Artificial Intelligence × Embedded Systems**
+> **🌐 Networks × 🔐 Cybersecurity × 🤖 Artificial Intelligence × ⚙️ Embedded Systems**
 
-I enjoy learning by building. Rather than focusing only on theoretical concepts, I try to transform what I learn into practical projects, experiments, simulations, and real-world solutions.
+I learn primarily through **hands-on projects, laboratories, experimentation, and problem solving**.
 
-My long-term goal is to become a **versatile cybersecurity and systems engineer**, capable of designing, securing, automating, and improving complex digital infrastructures.
-
----
-
-## 🎯 My Professional Direction
-
-I am progressively building expertise in several complementary areas:
-
-### 🔐 Cybersecurity
-
-I'm particularly interested in:
-
-* Network security
-* Ethical hacking
-* Vulnerability assessment
-* Penetration testing
-* Security monitoring
-* Threat detection
-* Incident response
-* Authentication and access control
-* Secure application development
-* Security automation
-
-I am interested in understanding both sides of cybersecurity:
-
-**Offensive Security**
-
-Understanding how vulnerabilities are discovered and exploited in controlled and authorized environments.
-
-**Defensive Security**
-
-Understanding how systems can detect, prevent, monitor, and respond to attacks.
-
-My objective is to develop a strong **security mindset**, not simply learn isolated tools.
+My goal is to progressively develop the skills required to become a **security and systems engineer** capable of designing reliable infrastructures, identifying security risks, automating technical operations, and integrating intelligent technologies into secure systems.
 
 ---
 
-## 🌐 Networking
+# 🎯 Technical Interests
 
-Networking is one of the foundations of my technical background.
+## 🔐 Cybersecurity
 
-I'm developing my knowledge in:
+My main areas of interest include:
+
+* Network Security
+* Ethical Hacking
+* Vulnerability Assessment
+* Penetration Testing
+* Security Monitoring
+* Threat Detection
+* Incident Response
+* Authentication & Access Control
+* Secure Application Development
+* Security Automation
+* SOC / Blue Team
+* Cloud Security
+
+I am particularly interested in understanding both **offensive and defensive security**.
+
+My objective is not simply to learn security tools, but to understand:
+
+**How systems fail → how attacks work → how they can be detected → how they can be prevented.**
+
+> All security testing is performed only in authorized environments, labs, CTFs, or systems where I have explicit permission to test.
+
+---
+
+# 🌐 Networking
+
+Networking is one of the foundations of my academic and technical journey.
+
+### Currently developing skills in:
 
 * TCP/IP
 * OSI Model
@@ -75,207 +79,199 @@ I'm developing my knowledge in:
 * DHCP
 * DNS
 * HTTP / HTTPS
-* Network troubleshooting
-* Network monitoring
 * Firewalls
 * VPN
-* Network security
+* Network Troubleshooting
+* Network Monitoring
+* Network Security
 
-I'm particularly interested in understanding how network architecture influences the overall security of an infrastructure.
+I am particularly interested in understanding how **network architecture, infrastructure and security work together**.
 
 ---
 
-## 🤖 Artificial Intelligence
+# 🤖 Artificial Intelligence
 
-Artificial Intelligence is another major area of interest.
+I'm exploring Artificial Intelligence as a tool for solving practical problems.
 
-I'm exploring how AI can be applied to practical problems, especially in:
+My current interests include:
 
-* Cybersecurity
-* Network monitoring
-* Threat detection
-* Anomaly detection
-* Automation
-* Intelligent systems
-* Data analysis
+* Machine Learning
+* Data Analysis
+* Intelligent Automation
+* Recommendation Systems
+* Anomaly Detection
+* AI Assistants
+* AI for Cybersecurity
+* Network Threat Detection
 
-I'm particularly interested in the intersection:
+One of my strongest interests is:
 
 > **AI × Cybersecurity**
 
-For example, using machine learning to identify abnormal network behavior or assist security analysts in detecting potential threats.
+For example, using machine learning to identify abnormal network behavior, detect suspicious activity, or assist security analysts.
 
 ---
 
-## ⚙️ Embedded Systems & IoT
+# ⚙️ Embedded Systems & IoT
 
-I'm also interested in **embedded systems and connected devices**.
+I'm also exploring **embedded systems, IoT and connected devices**.
 
-I'm exploring concepts related to:
+Areas of interest include:
 
 * Microcontrollers
 * Sensors
-* Embedded programming
+* Embedded Programming
 * IoT
-* Communication protocols
-* Device security
-* Edge computing
-* Intelligent connected systems
+* Communication Protocols
+* Device Security
+* Edge Computing
+* Embedded AI
 
-This area interests me because modern cybersecurity increasingly involves not only computers and servers, but also **connected physical devices**.
+My long-term interest is understanding how to build systems that are:
 
-My long-term vision is to understand how to build systems that are simultaneously:
-
-**Connected → Intelligent → Secure**
+> **Connected → Intelligent → Secure**
 
 ---
 
 # 🧠 Technical Skills
 
-## Programming Languages
+## 💻 Programming
 
-### Comfortable / Developing
+**Working with:**
 
-* Python
-* Java
-* C
-* JavaScript
-* SQL
-* Bash
+`Python` · `Java` · `C` · `JavaScript` · `SQL` · `Bash`
 
-I'm particularly interested in using programming for:
+I'm particularly interested in programming for:
 
-* automation;
-* backend development;
-* cybersecurity tooling;
-* data processing;
-* system administration;
-* AI experimentation.
+* Automation
+* Backend Development
+* Cybersecurity
+* Network Administration
+* Data Processing
+* AI Experiments
 
 ---
 
 ## 🌐 Web & Backend
 
-### Technologies
-
-* HTML5
-* CSS3
-* JavaScript
-* Next.js
-* Node.js
-* REST APIs
+`HTML5` · `CSS3` · `JavaScript` · `Next.js` · `Node.js` · `REST APIs`
 
 ### Databases
 
-* PostgreSQL
-* MySQL
+`PostgreSQL` · `MySQL`
 
-I'm interested in building secure and maintainable backend systems with clear API architecture and proper data management.
+I am interested in designing secure and maintainable applications with clear backend architecture and reliable data management.
 
 ---
 
 ## 🐧 Systems & Infrastructure
 
-* Linux
-* Windows
-* Git
-* GitHub
-* Docker
-* Command Line
-* Virtualization
-* System administration
+`Linux` · `Windows` · `Git` · `GitHub` · `Docker` · `CLI` · `Virtualization`
 
-I enjoy working close to the operating system and understanding how software interacts with infrastructure.
+I'm particularly interested in Linux, infrastructure, automation and system administration.
 
 ---
 
-## 🔐 Cybersecurity & Networking Tools
+## 🔎 Cybersecurity & Networking Tools
 
-Currently exploring and practicing with tools and technologies such as:
+Currently learning and practicing with:
 
-* Wireshark
-* Nmap
-* Cisco technologies
-* Linux security tools
-* Network monitoring
-* Vulnerability assessment tools
-* Burp Suite
-* OWASP resources
-* CTF platforms
+`Wireshark` · `Nmap` · `Burp Suite` · `Cisco` · `OWASP` · `CTF Platforms`
 
-All security testing is performed strictly in authorized environments, labs, CTFs, or systems where I have permission to test.
+I use these technologies primarily in controlled environments to understand networking, vulnerabilities, security mechanisms and defensive techniques.
 
 ---
 
-# 🛠️ Development Philosophy
+# 🚀 Featured Projects
 
-I believe that becoming a strong engineer is not about knowing hundreds of technologies.
+My repositories are where I turn theory into practical experience.
 
-It is about understanding:
+I focus on projects that demonstrate:
 
-> **Why a technology exists, when to use it, how it works, and how to integrate it into a reliable system.**
+**Problem → Architecture → Implementation → Security → Testing → Results**
 
-My approach is therefore based on:
+### 🔐 Cybersecurity
 
-### Learn → Build → Test → Break → Fix → Improve
+**Network Security Labs**
 
-I try to apply this methodology to my projects.
+Practical environments for studying network security, vulnerabilities, monitoring and defensive mechanisms.
+
+→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
 
 ---
 
-# 🚀 What I'm Currently Building
+### 🤖 Artificial Intelligence
 
-I'm interested in developing projects that combine multiple areas of technology.
+**AI & Intelligent Systems**
 
-Some of the types of projects I want to explore include:
+Experiments and projects exploring Machine Learning, automation, recommendation systems and AI applied to real-world problems.
 
-### 🔐 Cybersecurity Projects
+→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
 
-* Network monitoring systems
-* Security automation tools
-* Vulnerability analysis platforms
-* Authentication systems
-* Security dashboards
-* Threat detection systems
+---
 
-### 🤖 AI Projects
+### 🌐 Networking
 
-* AI assistants
-* Recommendation systems
-* Machine learning applications
-* Intelligent automation
-* AI-powered cybersecurity tools
+**Network & Infrastructure Projects**
 
-### 🌐 Networking Projects
+Projects focused on networking, monitoring, automation and infrastructure.
 
-* Network monitoring
-* Infrastructure automation
-* Network simulation
-* Secure network architectures
-* Network management tools
+→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
 
-### ⚙️ Embedded / IoT Projects
+---
 
-* Sensor-based systems
-* IoT monitoring
-* Smart devices
-* Embedded security
-* Edge AI
+### ⚙️ Embedded / IoT
+
+**Embedded & Connected Systems**
+
+Projects exploring embedded programming, IoT, sensors and secure connected systems.
+
+→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
+
+> ⭐ As my portfolio grows, this section will highlight my strongest individual repositories with detailed documentation, architecture diagrams, screenshots and technical explanations.
+
+---
+
+# 🛠️ Engineering Approach
+
+I believe engineering is not about collecting technologies.
+
+It's about understanding:
+
+> **Why → How → When → Security → Trade-offs**
+
+My learning process is:
+
+```text
+Learn
+  ↓
+Build
+  ↓
+Test
+  ↓
+Break
+  ↓
+Debug
+  ↓
+Secure
+  ↓
+Improve
+```
+
+I try to apply this methodology to every project I build.
 
 ---
 
 # 📚 Currently Learning
 
-I'm continuously improving my skills in:
-
 ```text
 Cybersecurity
-Networking
+Network Security
 Linux
 Python
 Java
-Artificial Intelligence
 Machine Learning
+Artificial Intelligence
 Embedded Systems
 IoT
 Cloud Computing
@@ -284,141 +280,93 @@ DevSecOps
 System Architecture
 ```
 
-I believe continuous learning is essential in technology because the ecosystem evolves constantly.
+I'm continuously expanding these skills through projects, labs, documentation and experimentation.
 
 ---
 
-# 🔬 Projects
+# 🎯 Career Direction
 
-My GitHub repositories document my learning journey and practical experiments.
+I'm particularly interested in future opportunities related to:
 
-I'm particularly interested in projects that demonstrate:
+* 🔐 Cybersecurity Engineering
+* 🌐 Network Engineering
+* 🛡️ Network Security
+* 🏢 SOC / Blue Team
+* ☁️ Cloud Security
+* 🔄 DevSecOps
+* 🤖 AI Security
+* ⚙️ Embedded Security
+* 📡 IoT Security
+* 🖥️ Systems Engineering
 
-* problem solving;
-* system design;
-* cybersecurity;
-* networking;
-* automation;
-* AI;
-* backend development;
-* infrastructure;
-* real-world applications.
-
-### ⭐ Featured Projects
-
-> Add your strongest 3–6 projects here.
-
-For each project, I recommend documenting:
-
-**Problem → Solution → Architecture → Technologies → Security → Results → Future Improvements**
-
-This allows recruiters to understand not only what you built, but also **how you think as an engineer**.
+I'm especially interested in **internships, apprenticeships, research projects, open-source collaboration and junior technical opportunities** where I can learn from experienced professionals and contribute to real projects.
 
 ---
 
-# 📈 My Engineering Goals
+# 📈 Engineering Goals
 
-My short-term goals are to:
+### Short Term
 
-* strengthen my networking fundamentals;
-* deepen my cybersecurity knowledge;
-* improve my programming skills;
-* build more production-oriented projects;
-* develop stronger Linux and infrastructure skills;
-* learn modern cloud technologies;
-* explore AI applications in cybersecurity;
-* gain practical experience through internships and real-world projects.
+* Strengthen networking fundamentals
+* Develop stronger Linux skills
+* Improve Python and systems programming
+* Build realistic cybersecurity labs
+* Develop production-oriented projects
+* Learn cloud infrastructure
+* Explore AI applications in security
 
-My long-term objective is to become an engineer capable of working across:
+### Long Term
+
+My goal is to become an engineer capable of working across:
 
 ```text
-Network
-    ↓
+Networks
+   ↓
 Infrastructure
-    ↓
+   ↓
+Systems
+   ↓
 Cybersecurity
-    ↓
+   ↓
 Software
-    ↓
+   ↓
 Artificial Intelligence
-    ↓
+   ↓
 Embedded / IoT
 ```
 
 ---
 
-# 💼 Career Interests
+# 🌍 Vision
 
-I'm particularly interested in opportunities related to:
+Modern technology is increasingly connecting:
 
-* Cybersecurity
-* Network Engineering
-* Security Engineering
-* SOC / Blue Team
-* Network Security
-* DevSecOps
-* Cloud Security
-* AI Security
-* Embedded Security
-* IoT Security
-* Systems Engineering
+**People → Devices → Networks → Systems → Data → AI**
 
-I'm also interested in internships, collaborative projects, research opportunities, and environments where I can learn from experienced engineers.
+This creates enormous opportunities, but also increasingly complex security challenges.
 
----
+My ambition is to contribute to the development of systems that are:
 
-# 🌍 My Vision
+### 🔐 Secure
 
-Technology is increasingly connecting everything:
+### 🤖 Intelligent
 
-**People → Systems → Networks → Devices → Data → AI**
+### 🌐 Connected
 
-This creates enormous opportunities, but also enormous security challenges.
+### ⚙️ Reliable
 
-My ambition is to participate in building the next generation of systems that are:
-
-### Secure 🔐
-
-### Intelligent 🤖
-
-### Connected 🌐
-
-### Reliable ⚙️
-
-I want to develop the technical depth necessary to understand these systems from the infrastructure level to the application level.
-
----
-
-# 🤝 Let's Connect
-
-I'm open to connecting with:
-
-* Cybersecurity professionals
-* Network engineers
-* Software engineers
-* AI engineers
-* Researchers
-* Students
-* Developers
-* Technology communities
-* Companies looking for motivated junior talent
-
-If you are interested in **Cybersecurity, Networking, AI, Embedded Systems or IoT**, feel free to connect and explore my work.
+I want to build the technical depth necessary to understand systems from the **network and infrastructure layer to the application and intelligence layer**.
 
 ---
 
 # 📊 GitHub Activity
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=DevRicardo2007&show_icons=true&theme=transparent&hide_border=true" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=DevRicardo2007&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DevRicardo2007&theme=transparent&hide_border=true" />
-
+  <img src="https://streak-stats.demolab.com?user=DevRicardo2007&theme=transparent&hide_border=true" />
 </p>
 
 ---
@@ -426,26 +374,46 @@ If you are interested in **Cybersecurity, Networking, AI, Embedded Systems or Io
 # 🧩 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,nextjs,nodejs,postgres,mysql,linux,docker,git,github,bash" />
-
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,nextjs,nodejs,postgres,mysql,linux,docker,git,github,bash" />
 </p>
 
 ---
 
-## ⚡ A little more about me
+# 🤝 Let's Connect
+
+I'm always interested in connecting with:
+
+* Cybersecurity professionals
+* Network Engineers
+* Software Engineers
+* AI Engineers
+* Researchers
+* Developers
+* Open-source contributors
+* Technology communities
+
+If you are working on **Cybersecurity, Networking, Artificial Intelligence, Embedded Systems or IoT**, I'd be happy to connect, learn and collaborate.
+
+---
+
+## ⚡ Quick Facts
 
 ```text
 🎓 L2 Network & Cybersecurity Student
 🔐 Cybersecurity Enthusiast
-🌐 Networking
-🤖 Artificial Intelligence
-⚙️ Embedded Systems
+🌐 Network & Infrastructure
+🤖 AI Explorer
+⚙️ Embedded Systems & IoT
+🐧 Linux
+🐍 Python
 🌍 Togo
-🚀 Always Learning
-🛠️ Always Building
+🚀 Building • Learning • Improving
 ```
 
 ---
 
-> **"Learn deeply. Build continuously. Secure everything."**
+> **Learn deeply. Build continuously. Secure everything.**
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+</p>
