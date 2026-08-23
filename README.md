@@ -411,13 +411,13 @@ If you are interested in **Cybersecurity, Networking, AI, Embedded Systems or Io
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=DevRicardo2007&show_icons=true&theme=transparent&hide_border=true" />
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DevRicardo2007&theme=transparent&hide_border=true" />
 
 </p>
 
