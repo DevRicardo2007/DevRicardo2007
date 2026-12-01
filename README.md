@@ -1,419 +1,77 @@
-# 👋 Hi, I'm Romain ABE
+<!-- ===================== EN-TÊTE ===================== --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1b6bff&height=190&section=header&text=Romain%20ABE&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybers%C3%A9curit%C3%A9%20%C2%B7%20R%C3%A9seaux%20%C2%B7%20Backend&descAlignY=62&descSize=20" alt="Romain ABE – Cybersécurité · Réseaux · Backend" /> <a href="https://github.com/DevRicardo2007"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=1B6BFF&center=true&vCenter=true&width=760&lines=Étudiant+en+Licence+2+Systèmes+%26+Réseaux;Cybersécurité+%C2%B7+Réseaux+%C2%B7+Backend;Je+construis%2C+je+teste%2C+je+sécurise;Recherche+de+stage+%F0%9F%9A%80" alt="Texte animé" /> </a> <br/> <img src="https://img.shields.io/badge/Recherche-Stage%20Cybers%C3%A9curit%C3%A9%20%7C%20Backend-1b6bff?style=for-the-badge" alt="Recherche de stage" /> <img src="https://img.shields.io/badge/Localisation-Lom%C3%A9%2C%20Togo-0b1f44?style=for-the-badge" alt="Lomé, Togo" />
 
-### 🎓 L2 Network & Cybersecurity Student · 🔐 Cybersecurity Enthusiast · 🤖 AI Explorer · ⚙️ Embedded Systems
+<br/><br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Network%20%26%20Cybersecurity-0A66C2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Embedded%20Systems-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+<a href="https://www.linkedin.com/in/romain-abe-228togo/"> <img src="https://img.shields.io/badge/LinkedIn-Romain%20ABE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:aberomain3@gmail.com"> <img src="https://img.shields.io/badge/Email-aberomain3%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </div>
+👋 À propos
 
-<p>
-  <a href="https://github.com/DevRicardo2007">
-    <img src="https://img.shields.io/github/followers/DevRicardo2007?label=Followers&style=flat-square" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=DevRicardo2007&style=flat-square&color=blue" />
-</p>
+Étudiant en Licence 2 Systèmes et Réseaux Informatiques à Lomé (Togo), je me forme à la cybersécurité, aux réseaux et au développement backend.
 
----
+Mon approche : comprendre comment un système tombe en panne ou se fait attaquer, pour apprendre à le concevoir de façon fiable et sécurisée. J'apprends par la pratique : laboratoires, projets, CTF et documentation.
 
-## 👨‍💻 About Me
+🔒 Tous mes tests de sécurité sont réalisés uniquement dans des environnements autorisés : mon laboratoire personnel, des plateformes d'entraînement (CTF) ou des systèmes pour lesquels j'ai une autorisation explicite.
 
-I am a **second-year Bachelor's student in Computer Networks and Cybersecurity**, based in Togo, with a strong interest in building, securing, and understanding modern digital systems.
+🎯 Ce que je recherche
+	
+🔐 Stage en cybersécurité	Sécurité applicative, tests de vulnérabilités, OWASP Top 10
+⚙️ Stage développeur backend	API REST, bases de données, authentification, bonnes pratiques
+🌐 Stage réseaux / systèmes	Administration Linux, virtualisation, supervision
 
-My technical interests sit at the intersection of:
+📩 Contact : aberomain3@gmail.com · LinkedIn
 
-> **🌐 Networks × 🔐 Cybersecurity × 🤖 Artificial Intelligence × ⚙️ Embedded Systems**
+🧠 Compétences
+✅ Ce que je pratique
+<div align="center"> <img src="https://skillicons.dev/icons?i=python,js,php,html,css,mysql,postgres,linux,bash,git,github&perline=11" alt="Technologies pratiquées" /> </div>
+Domaine	Détail
+Réseaux	TCP/IP, DNS, DHCP, VLAN, trunk, routage inter-VLAN, Cisco Packet Tracer
+Systèmes & virtualisation	Linux, Windows, Proxmox VE, VirtualBox, conteneurs LXC
+Supervision & serveurs	Zabbix, Apache2, BIND9
+Sécurité (en laboratoire)	Kali Linux, Nmap, Wireshark, OWASP Top 10, CTF
+Backend	Python, PHP, JavaScript, API, MySQL, PostgreSQL
+📚 Ce que j'apprends en ce moment
+<div align="center"> <img src="https://skillicons.dev/icons?i=docker,nodejs,express,django,java,c&perline=6" alt="Technologies en apprentissage" /> </div>
 
-I learn primarily through **hands-on projects, laboratories, experimentation, and problem solving**.
+Burp Suite · Sécurité des API · Authentification & contrôle d'accès · DevSecOps · Docker · Django / Express · Cloud
 
-My goal is to progressively develop the skills required to become a **security and systems engineer** capable of designing reliable infrastructures, identifying security risks, automating technical operations, and integrating intelligent technologies into secure systems.
+💡 Je sépare volontairement ce que je pratique de ce que j'apprends : je préfère être précis plutôt que d'allonger une liste.
 
----
+🚀 Projets
+Projet	Techno	Description
+CodeAlpha_Basic_Network_Sniffer	Python	Sniffer réseau de base : capture et analyse de paquets
+TCCHackDefend2026_CotiPay	JavaScript	Projet réalisé dans le cadre de TCC Hack & Defend 2026
+Al-Ribat	PHP	Application web en PHP
+research-nexus-ai	TypeScript	Projet autour de l'IA et de la recherche
+Projetsql	SQL	Projet de conception et de requêtes de base de données
+🔬 En cours
+🔐 Laboratoire de cybersécurité sous Proxmox : Kali Linux + application volontairement vulnérable (OWASP Juice Shop / DVWA), analyse avec Nmap et Wireshark, rapports de vulnérabilités. Documentation à venir.
+⚙️ API REST sécurisée : authentification, gestion des rôles, tests et documentation OpenAPI. Dépôt à venir.
+🛠️ Ma méthode
+text
+Apprendre → Construire → Tester → Casser → Corriger → Sécuriser → Améliorer
 
-# 🎯 Technical Interests
+Pour chaque projet, j'essaie de documenter : le problème · l'architecture · la mise en œuvre · la sécurité · les tests · les résultats.
 
-## 🔐 Cybersecurity
+📈 Objectifs
 
-My main areas of interest include:
+Court terme
 
-* Network Security
-* Ethical Hacking
-* Vulnerability Assessment
-* Penetration Testing
-* Security Monitoring
-* Threat Detection
-* Incident Response
-* Authentication & Access Control
-* Secure Application Development
-* Security Automation
-* SOC / Blue Team
-* Cloud Security
+Décrocher un stage en cybersécurité ou en développement backend
+Publier mon laboratoire de sécurité avec un rapport de vulnérabilités
+Réaliser une API REST sécurisée avec tests et documentation
+Renforcer mes bases Linux et Python
 
-I am particularly interested in understanding both **offensive and defensive security**.
+Long terme
 
-My objective is not simply to learn security tools, but to understand:
+Devenir ingénieur capable de travailler sur les réseaux, les systèmes et la sécurité, jusqu'à la couche applicative
+Explorer l'IA appliquée à la cybersécurité (détection d'anomalies réseau)
+🤝 Échangeons
 
-**How systems fail → how attacks work → how they can be detected → how they can be prevented.**
+Je suis ouvert aux stages, aux alternances, aux projets collaboratifs et aux échanges avec des professionnels de la cybersécurité, des réseaux et du développement.
 
-> All security testing is performed only in authorized environments, labs, CTFs, or systems where I have explicit permission to test.
+<div align="center"> <a href="mailto:aberomain3@gmail.com"> <img src="https://img.shields.io/badge/%F0%9F%93%A9%20%C3%89crivez--moi-1b6bff?style=for-the-badge" alt="Écrivez-moi" /> </a>
 
----
+<br/><br/>
 
-# 🌐 Networking
+Apprendre en profondeur. Construire sans cesse. Sécuriser tout.
 
-Networking is one of the foundations of my academic and technical journey.
-
-### Currently developing skills in:
-
-* TCP/IP
-* OSI Model
-* IPv4 / IPv6
-* Subnetting
-* Routing
-* Switching
-* VLAN
-* DHCP
-* DNS
-* HTTP / HTTPS
-* Firewalls
-* VPN
-* Network Troubleshooting
-* Network Monitoring
-* Network Security
-
-I am particularly interested in understanding how **network architecture, infrastructure and security work together**.
-
----
-
-# 🤖 Artificial Intelligence
-
-I'm exploring Artificial Intelligence as a tool for solving practical problems.
-
-My current interests include:
-
-* Machine Learning
-* Data Analysis
-* Intelligent Automation
-* Recommendation Systems
-* Anomaly Detection
-* AI Assistants
-* AI for Cybersecurity
-* Network Threat Detection
-
-One of my strongest interests is:
-
-> **AI × Cybersecurity**
-
-For example, using machine learning to identify abnormal network behavior, detect suspicious activity, or assist security analysts.
-
----
-
-# ⚙️ Embedded Systems & IoT
-
-I'm also exploring **embedded systems, IoT and connected devices**.
-
-Areas of interest include:
-
-* Microcontrollers
-* Sensors
-* Embedded Programming
-* IoT
-* Communication Protocols
-* Device Security
-* Edge Computing
-* Embedded AI
-
-My long-term interest is understanding how to build systems that are:
-
-> **Connected → Intelligent → Secure**
-
----
-
-# 🧠 Technical Skills
-
-## 💻 Programming
-
-**Working with:**
-
-`Python` · `Java` · `C` · `JavaScript` · `SQL` · `Bash`
-
-I'm particularly interested in programming for:
-
-* Automation
-* Backend Development
-* Cybersecurity
-* Network Administration
-* Data Processing
-* AI Experiments
-
----
-
-## 🌐 Web & Backend
-
-`HTML5` · `CSS3` · `JavaScript` · `Next.js` · `Node.js` · `REST APIs`
-
-### Databases
-
-`PostgreSQL` · `MySQL`
-
-I am interested in designing secure and maintainable applications with clear backend architecture and reliable data management.
-
----
-
-## 🐧 Systems & Infrastructure
-
-`Linux` · `Windows` · `Git` · `GitHub` · `Docker` · `CLI` · `Virtualization`
-
-I'm particularly interested in Linux, infrastructure, automation and system administration.
-
----
-
-## 🔎 Cybersecurity & Networking Tools
-
-Currently learning and practicing with:
-
-`Wireshark` · `Nmap` · `Burp Suite` · `Cisco` · `OWASP` · `CTF Platforms`
-
-I use these technologies primarily in controlled environments to understand networking, vulnerabilities, security mechanisms and defensive techniques.
-
----
-
-# 🚀 Featured Projects
-
-My repositories are where I turn theory into practical experience.
-
-I focus on projects that demonstrate:
-
-**Problem → Architecture → Implementation → Security → Testing → Results**
-
-### 🔐 Cybersecurity
-
-**Network Security Labs**
-
-Practical environments for studying network security, vulnerabilities, monitoring and defensive mechanisms.
-
-→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
-
----
-
-### 🤖 Artificial Intelligence
-
-**AI & Intelligent Systems**
-
-Experiments and projects exploring Machine Learning, automation, recommendation systems and AI applied to real-world problems.
-
-→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
-
----
-
-### 🌐 Networking
-
-**Network & Infrastructure Projects**
-
-Projects focused on networking, monitoring, automation and infrastructure.
-
-→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
-
----
-
-### ⚙️ Embedded / IoT
-
-**Embedded & Connected Systems**
-
-Projects exploring embedded programming, IoT, sensors and secure connected systems.
-
-→ [View projects](https://github.com/DevRicardo2007?tab=repositories)
-
-> ⭐ As my portfolio grows, this section will highlight my strongest individual repositories with detailed documentation, architecture diagrams, screenshots and technical explanations.
-
----
-
-# 🛠️ Engineering Approach
-
-I believe engineering is not about collecting technologies.
-
-It's about understanding:
-
-> **Why → How → When → Security → Trade-offs**
-
-My learning process is:
-
-```text
-Learn
-  ↓
-Build
-  ↓
-Test
-  ↓
-Break
-  ↓
-Debug
-  ↓
-Secure
-  ↓
-Improve
-```
-
-I try to apply this methodology to every project I build.
-
----
-
-# 📚 Currently Learning
-
-```text
-Cybersecurity
-Network Security
-Linux
-Python
-Java
-Machine Learning
-Artificial Intelligence
-Embedded Systems
-IoT
-Cloud Computing
-Docker
-DevSecOps
-System Architecture
-```
-
-I'm continuously expanding these skills through projects, labs, documentation and experimentation.
-
----
-
-# 🎯 Career Direction
-
-I'm particularly interested in future opportunities related to:
-
-* 🔐 Cybersecurity Engineering
-* 🌐 Network Engineering
-* 🛡️ Network Security
-* 🏢 SOC / Blue Team
-* ☁️ Cloud Security
-* 🔄 DevSecOps
-* 🤖 AI Security
-* ⚙️ Embedded Security
-* 📡 IoT Security
-* 🖥️ Systems Engineering
-
-I'm especially interested in **internships, apprenticeships, research projects, open-source collaboration and junior technical opportunities** where I can learn from experienced professionals and contribute to real projects.
-
----
-
-# 📈 Engineering Goals
-
-### Short Term
-
-* Strengthen networking fundamentals
-* Develop stronger Linux skills
-* Improve Python and systems programming
-* Build realistic cybersecurity labs
-* Develop production-oriented projects
-* Learn cloud infrastructure
-* Explore AI applications in security
-
-### Long Term
-
-My goal is to become an engineer capable of working across:
-
-```text
-Networks
-   ↓
-Infrastructure
-   ↓
-Systems
-   ↓
-Cybersecurity
-   ↓
-Software
-   ↓
-Artificial Intelligence
-   ↓
-Embedded / IoT
-```
-
----
-
-# 🌍 Vision
-
-Modern technology is increasingly connecting:
-
-**People → Devices → Networks → Systems → Data → AI**
-
-This creates enormous opportunities, but also increasingly complex security challenges.
-
-My ambition is to contribute to the development of systems that are:
-
-### 🔐 Secure
-
-### 🤖 Intelligent
-
-### 🌐 Connected
-
-### ⚙️ Reliable
-
-I want to build the technical depth necessary to understand systems from the **network and infrastructure layer to the application and intelligence layer**.
-
----
-
-# 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DevRicardo2007&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DevRicardo2007&theme=transparent&hide_border=true" />
-</p>
-
----
-
-# 🧩 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,nextjs,nodejs,postgres,mysql,linux,docker,git,github,bash" />
-</p>
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in connecting with:
-
-* Cybersecurity professionals
-* Network Engineers
-* Software Engineers
-* AI Engineers
-* Researchers
-* Developers
-* Open-source contributors
-* Technology communities
-
-If you are working on **Cybersecurity, Networking, Artificial Intelligence, Embedded Systems or IoT**, I'd be happy to connect, learn and collaborate.
-
----
-
-## ⚡ Quick Facts
-
-```text
-🎓 L2 Network & Cybersecurity Student
-🔐 Cybersecurity Enthusiast
-🌐 Network & Infrastructure
-🤖 AI Explorer
-⚙️ Embedded Systems & IoT
-🐧 Linux
-🐍 Python
-🌍 Togo
-🚀 Building • Learning • Improving
-```
-
----
-
-> **Learn deeply. Build continuously. Secure everything.**
-
-<p align="center">
-  <b>Thanks for visiting my profile!</b>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b6bff,100:0b1f44&height=110&section=footer" alt="" /> </div>
